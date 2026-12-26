@@ -8,3 +8,5 @@ Run: `python3 main.py`
 ![reward](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35/1575498508-ctrl/late-excuse/reward.svg)
 
 https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35
+[View this bounty on make.fun](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35)
+
